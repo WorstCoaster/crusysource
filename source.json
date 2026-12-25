@@ -20,7 +20,8 @@
           "version": "4.5.0",
           "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
           "date": "2026-12-24T23:46:59Z",
-          "downloadURL": "https://raw.githubusercontent.com/WorstCoaster/crusysource/refs/heads/main/SudoSign-unsigned.ipa",
+          "downloadURL": "https://github.com/WorstCoaster/crusysource/blob/main/SudoSign-unsigned.ipa",
+          "size": 33463976,
           "minOSVersion": "16.0"
         }
       ],
