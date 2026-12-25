@@ -23,13 +23,6 @@
           "downloadURL": "https://github.com/WorstCoaster/crusysource/blob/main/SudoSign-unsigned.ipa",
           "size": 33463976,
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-24T23:24:38Z",
-          "downloadURL": "",
-          "size": 0
         }
       ],
       "appPermissions": {
@@ -37,38 +30,6 @@
         "privacy": {
           "NSLocalNetworkUsageDescription": "SudoSign uses the local network to pair this device and to share files with Web Manager.",
           "NSUserNotificationUsageDescription": "SudoSign will notify you when downloads complete and are ready to import."
-        }
-      }
-    },
-    {
-      "name": "Horizon",
-      "bundleIdentifier": "dev.horizon.game123",
-      "developerName": "",
-      "localizedDescription": "Horizon but with the mods i play",
-      "iconURL": "https://github.com/WorstCoaster/crusysource/blob/main/Horizz.png?raw=true",
-      "tintColor": "#B7905D",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.2.8",
-          "buildVersion": "1",
-          "date": "2026-12-24T23:57:36Z",
-          "downloadURL": "",
-          "size": 642642303,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-24T23:47:17Z",
-          "downloadURL": "",
-          "size": 0
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Horizon finds worlds opened to LAN, and takes game files from your computer on this network."
         }
       }
     }
