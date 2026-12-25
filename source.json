@@ -1,0 +1,76 @@
+{
+  "name": "TheCrust",
+  "subtitle": "Don't Cut it Off!",
+  "description": "I’ll throw all of the stuff here. Im not sure yet.",
+  "iconURL": "https://github.com/worstcoaster/CrusySource/blob/main/Sandwich.png?raw=true",
+  "headerURL": "https://github.com/worstcoaster/CrusySource/blob/main/Sandwiches.png?raw=true",
+  "tintColor": "#EFDEA9",
+  "apps": [
+    {
+      "name": "SudoSign",
+      "bundleIdentifier": "com.sudosign.app",
+      "developerName": "SudoSaturn",
+      "subtitle": "another signer nobody asked for ",
+      "localizedDescription": "a fork of a fork of a signer. but now with unfairplay!",
+      "iconURL": "https://github.com/WorstCoaster/crusysource/blob/main/SudoSignIcon.png?raw=true",
+      "tintColor": "#F9FCFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-24T23:46:59Z",
+          "downloadURL": "https://github.com/WorstCoaster/crusysource/blob/main/SudoSign-unsigned.ipa",
+          "size": 33463976,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T23:24:38Z",
+          "downloadURL": "",
+          "size": 0
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SudoSign uses the local network to pair this device and to share files with Web Manager.",
+          "NSUserNotificationUsageDescription": "SudoSign will notify you when downloads complete and are ready to import."
+        }
+      }
+    },
+    {
+      "name": "Horizon",
+      "bundleIdentifier": "dev.horizon.game123",
+      "developerName": "",
+      "localizedDescription": "Horizon but with the mods i play",
+      "iconURL": "https://github.com/WorstCoaster/crusysource/blob/main/Horizz.png?raw=true",
+      "tintColor": "#B7905D",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.8",
+          "buildVersion": "1",
+          "date": "2026-12-24T23:57:36Z",
+          "downloadURL": "",
+          "size": 642642303,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T23:47:17Z",
+          "downloadURL": "",
+          "size": 0
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Horizon finds worlds opened to LAN, and takes game files from your computer on this network."
+        }
+      }
+    }
+  ]
+}
