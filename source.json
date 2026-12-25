@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.0.9",
+          "buildVersion": "7",
+          "date": "2026-12-25T19:26:20Z",
+          "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/sudosign-v0.0.9/SudoSign-unsigned.ipa",
+          "size": 51943366,
+          "sha256": "12be7652081ba637b11528ce87e0ba470c71587c83100eb9673c75d707d5fdd2",
+          "minOSVersion": "16.0",
+          "localizedDescription": "SudoSign iOS release v0.0.9"
+        },
+        {
           "version": "0.0.8",
           "buildVersion": "6",
           "date": "2026-12-25T19:18:23Z",
@@ -102,10 +112,10 @@
           "NSUserNotificationUsageDescription": "SudoSign will notify you when downloads complete and are ready to import."
         }
       },
-      "version": "0.0.8",
-      "versionDate": "2026-12-25T19:18:23Z",
-      "size": 51939156,
-      "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/sudosign-v0.0.8/SudoSign-unsigned.ipa"
+      "version": "0.0.9",
+      "versionDate": "2026-12-25T19:26:20Z",
+      "size": 51943366,
+      "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/sudosign-v0.0.9/SudoSign-unsigned.ipa"
     },
     {
       "name": "Horizon",
