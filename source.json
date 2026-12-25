@@ -44,26 +44,29 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.2.15",
-          "buildVersion": "15",
-          "date": "2026-12-25T09:25:00Z",
-          "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/v0.2.15/HorizonGame-unsigned.ipa",
-          "size": 642732720,
-          "sha256": "14375664c3543af8236ad6d686b276441be67822046d8e530179926de621118d",
-          "minOSVersion": "15.0"
+          "version": "0.2.16",
+          "buildVersion": "16",
+          "date": "2026-12-25T10:55:07Z",
+          "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.16/HorizonGame-unsigned.ipa",
+          "size": 647496497,
+          "sha256": "6be2f36838b903ae76ab01e99c040bf1e2baa44752434a632284bb1e451b1484",
+          "minOSVersion": "15.0",
+          "localizedDescription": "Horizon iOS release v0.2.16"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Horizon finds worlds opened to LAN, and takes game files from your computer on this network."
+        }
       }
     },
     {
       "name": "TeleCloud",
       "bundleIdentifier": "org.telecloud.ioz",
       "developerName": "SudoSaturn",
-      "subtitle": "",
-      "localizedDescription": "",
+      "subtitle": "TeleCloud for iOS",
+      "localizedDescription": "TeleCloud iOS release v1.0",
       "tintColor": "#4A7C59",
       "category": "utilities",
       "versions": [
@@ -80,8 +83,11 @@
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
-      }
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "TeleCloud can connect to a self-hosted server on your local network."
+        }
+      },
+      "iconURL": "https://github.com/WorstCoaster/crusysource/blob/main/telecloud-icon.png?raw=true"
     }
   ]
 }
