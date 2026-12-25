@@ -8,6 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 import plistlib
+import re
 import zipfile
 
 
@@ -17,9 +18,7 @@ def read_ipa_metadata(ipa_path: Path) -> dict[str, str]:
             (
                 name
                 for name in zf.namelist()
-                if name.startswith("Payload/")
-                and name.endswith(".app/Info.plist")
-                and name.count("/") == 2
+                if re.match(r"^(?:\./)?Payload/[^/]+\.app/Info\.plist$", name, re.I)
             ),
             None,
         )
