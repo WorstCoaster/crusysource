@@ -114,17 +114,24 @@ def main() -> int:
         else:
             app["iconURL"] = "https://github.com/WorstCoaster/crusysource/blob/main/Sandwich.png?raw=true"
 
+    size = args.ipa.stat().st_size
     entry: dict[str, object] = {
         "version": meta["version"],
         "buildVersion": meta["buildVersion"],
         "date": args.date,
         "downloadURL": args.download_url,
-        "size": args.ipa.stat().st_size,
+        "size": size,
         "sha256": file_sha256(args.ipa),
         "minOSVersion": meta["minOSVersion"],
     }
     if args.description.strip():
         entry["localizedDescription"] = args.description.strip()
+
+    # Populate top-level app fields for classic AltStore / signer compatibility
+    app["version"] = meta["version"]
+    app["versionDate"] = args.date
+    app["size"] = size
+    app["downloadURL"] = args.download_url
 
     versions = [
         v

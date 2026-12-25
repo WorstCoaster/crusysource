@@ -46,7 +46,7 @@
         {
           "version": "0.2.16",
           "buildVersion": "16",
-          "date": "2026-12-25T10:55:07Z",
+          "date": "2026-12-25T11:00:32Z",
           "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.16/HorizonGame-unsigned.ipa",
           "size": 647496497,
           "sha256": "6be2f36838b903ae76ab01e99c040bf1e2baa44752434a632284bb1e451b1484",
@@ -59,7 +59,11 @@
         "privacy": {
           "NSLocalNetworkUsageDescription": "Horizon finds worlds opened to LAN, and takes game files from your computer on this network."
         }
-      }
+      },
+      "version": "0.2.16",
+      "versionDate": "2026-12-25T11:00:32Z",
+      "size": 647496497,
+      "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.16/HorizonGame-unsigned.ipa"
     },
     {
       "name": "TeleCloud",
@@ -73,7 +77,7 @@
         {
           "version": "1.0",
           "buildVersion": "1",
-          "date": "2026-12-25T10:41:17Z",
+          "date": "2026-12-25T13:32:01Z",
           "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/telecloud-v1.0/Telecloud.ipa",
           "size": 29630826,
           "sha256": "3ffeb82ebacc480217d4a683c8e7d0ecde7df5539aa6d80afcdef4fcf9ad15e8",
@@ -87,7 +91,11 @@
           "NSLocalNetworkUsageDescription": "TeleCloud can connect to a self-hosted server on your local network."
         }
       },
-      "iconURL": "https://github.com/WorstCoaster/crusysource/blob/main/telecloud-icon.png?raw=true"
+      "iconURL": "https://github.com/WorstCoaster/crusysource/blob/main/telecloud-icon.png?raw=true",
+      "version": "1.0",
+      "versionDate": "2026-12-25T13:32:01Z",
+      "size": 29630826,
+      "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/telecloud-v1.0/Telecloud.ipa"
     }
   ]
 }
