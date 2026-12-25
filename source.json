@@ -32,6 +32,31 @@
           "NSUserNotificationUsageDescription": "SudoSign will notify you when downloads complete and are ready to import."
         }
       }
+    },
+    {
+      "name": "Horizon",
+      "bundleIdentifier": "dev.horizon.game123",
+      "developerName": "SudoSaturn",
+      "subtitle": "Minecraft Rust Edition with Native Mods",
+      "localizedDescription": "Horizon iOS client with native Rust mods (Create, Farmer's Delight, Eternal Starlight, JEI, Biomes O' Plenty, and more).",
+      "iconURL": "https://github.com/WorstCoaster/crusysource/blob/main/Horizz.png?raw=true",
+      "tintColor": "#4A7C59",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.15",
+          "buildVersion": "15",
+          "date": "2026-12-25T09:25:00Z",
+          "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/v0.2.15/HorizonGame-unsigned.ipa",
+          "size": 642732720,
+          "sha256": "14375664c3543af8236ad6d686b276441be67822046d8e530179926de621118d",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ]
 }
