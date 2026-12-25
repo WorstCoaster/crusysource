@@ -68,6 +68,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.2.17",
+          "buildVersion": "17",
+          "date": "2026-12-25T14:56:15Z",
+          "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.17/HorizonGame-unsigned.ipa",
+          "size": 647514980,
+          "sha256": "22a96bf5e6015c92a63006127ccca8e6d1fd11f1df1517ed7a9a8fb24f4a4b6c",
+          "minOSVersion": "15.0",
+          "localizedDescription": "Horizon iOS release v0.2.17"
+        },
+        {
           "version": "0.2.16",
           "buildVersion": "16",
           "date": "2026-12-25T11:00:32Z",
@@ -84,10 +94,10 @@
           "NSLocalNetworkUsageDescription": "Horizon finds worlds opened to LAN, and takes game files from your computer on this network."
         }
       },
-      "version": "0.2.16",
-      "versionDate": "2026-12-25T11:00:32Z",
-      "size": 647496497,
-      "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.16/HorizonGame-unsigned.ipa"
+      "version": "0.2.17",
+      "versionDate": "2026-12-25T14:56:15Z",
+      "size": 647514980,
+      "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.17/HorizonGame-unsigned.ipa"
     },
     {
       "name": "TeleCloud",
