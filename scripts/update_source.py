@@ -28,6 +28,7 @@ def read_ipa_metadata(ipa_path: Path) -> dict[str, str]:
         info = plistlib.loads(zf.read(plist_name))
     return {
         "bundleIdentifier": str(info.get("CFBundleIdentifier", "")),
+        "name": str(info.get("CFBundleDisplayName") or info.get("CFBundleName") or "App"),
         "version": str(info.get("CFBundleShortVersionString", "")),
         "buildVersion": str(info.get("CFBundleVersion", "1")),
         "minOSVersion": str(info.get("MinimumOSVersion", "15.0")),
@@ -61,9 +62,18 @@ def main() -> int:
         None,
     )
     if app is None:
-        raise SystemExit(
-            f"Bundle identifier {meta['bundleIdentifier']!r} not found in {args.source}"
-        )
+        app = {
+            "name": meta["name"],
+            "bundleIdentifier": meta["bundleIdentifier"],
+            "developerName": "SudoSaturn",
+            "subtitle": "",
+            "localizedDescription": "",
+            "tintColor": "#4A7C59",
+            "category": "utilities",
+            "versions": [],
+            "appPermissions": {"entitlements": [], "privacy": {}},
+        }
+        source.setdefault("apps", []).append(app)
 
     entry: dict[str, object] = {
         "version": meta["version"],
