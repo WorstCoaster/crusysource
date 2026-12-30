@@ -130,10 +130,10 @@
         {
           "version": "0.2.37",
           "buildVersion": "37",
-          "date": "2026-12-30T20:33:26Z",
+          "date": "2026-12-30T22:08:44Z",
           "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.37/HorizonGame-unsigned.ipa",
-          "size": 652823386,
-          "sha256": "0a759954cdb4407b45b868a13b62dd913e33b84deb13fa31970d1e8fd14d224a",
+          "size": 652824968,
+          "sha256": "f5a55fe9095e4d21207301ddc63333dc4af2d25f239f98e044a3ce2823da961a",
           "minOSVersion": "15.0",
           "localizedDescription": "Horizon iOS release v0.2.37"
         },
@@ -355,8 +355,8 @@
         }
       },
       "version": "0.2.37",
-      "versionDate": "2026-12-30T20:33:26Z",
-      "size": 652823386,
+      "versionDate": "2026-12-30T22:08:44Z",
+      "size": 652824968,
       "downloadURL": "https://github.com/WorstCoaster/crusysource/releases/download/horizon-v0.2.37/HorizonGame-unsigned.ipa"
     },
     {
